@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/omnicom-banner.svg" alt="OmniCom" width="100%" />
+  <img src="assets/project-house-research-hero.webp" alt="OmniCom" width="100%" />
 </p>
 
 # OmniCom
